@@ -1,6 +1,6 @@
 # study-tips-for-programming
 
-"Helpful Learning Resources for Coding."
+Helpful Learning Resources
 
 List of Helpful Learning Resources:
 1. Programiz (https://www.programiz.com/)
@@ -8,6 +8,7 @@ List of Helpful Learning Resources:
 3. W3Schools (https://www.w3schools.com/)
 4. Github Skills (https://skills.github.com/)
 5. Visual Studio Code (https://code.visualstudio.com/)
+
 Git Best Practices
 
 Follow these effective Git Practices to help developers work together efficiently while avoiding mistakes. 
