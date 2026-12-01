@@ -1,6 +1,4 @@
 # study-tips-for-programming
-
-"Helpful Learning Resources For Coding"
 Helpful Learning Resources
 
 The list of Helpful Learning Resources:
