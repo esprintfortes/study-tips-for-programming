@@ -1,8 +1,8 @@
 # study-tips-for-programming
 
-"Helpful Learning Resources for Coding."
+"Helpful Learning Resources For Coding"
 
-List of Helpful Learning Resources:
+The list of Helpful Learning Resources:
 1. Programiz (https://www.programiz.com/)
 2. FreeCodeCamp ( https://www.freecodecamp.org/)
 3. W3Schools (https://www.w3schools.com/)
